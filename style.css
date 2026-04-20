@@ -1,0 +1,116 @@
+/* style.css dosyanızda body kısmını bununla değiştirin */
+body {
+    background-color: #121212; /* Ekranın siyah arka planı */
+    margin: 0;
+    padding: 0;
+    display: flex; /* İçeriği esnek kutu modeline alıyoruz */
+    justify-content: center; /* İçeriği yatayda (sağ-sol) tam ortaya alır */
+    align-items: center; /* İçeriği dikeyde tam ortaya alır (opsiyonel ama önerilir) */
+    min-height: 100vh; /* Tarayıcının tam boyunu kullanır */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* style.css dosyanızda .altin-oran-konteynir kısmını bununla değiştirin */
+.altin-oran-konteynir {
+    background-color: #ffffff; /* Beyaz kutu */
+    width: 90%; /* Mobilde kutunun ekranın %90'ını kaplamasını sağlar */
+    max-width: 950px; /* Kutunun en fazla 950px genişliğinde kalmasını sağlar, daha fazla büyümez */
+    margin: 20px auto; /* Kutu ile ekran kenarı arasında boşluk bırakır ve ortalar */
+    padding: 60px; /* İçerik ile kutu kenarı arasındaki boşluk */
+    border-radius: 25px; /* Köşeleri yumuşatır */
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5); /* Siyah arka planda kutuyu parlatır */
+    box-sizing: border-box; /* Padding'in kutuyu dışarı taşırmasını engeller */
+    overflow: hidden; /* Dışarı taşan resimleri keser */
+}
+
+/* SARI RGB BAŞLIK */
+.metin {
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1.1;
+    display: block;
+    width: 100%;
+    background: linear-gradient(to right, #bf953f 0%, #fcf6ba 25%, #b38728 50%, #fbf5b7 75%, #aa771c 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gold-flow 6s linear infinite;
+}
+
+@keyframes gold-flow {
+    to { background-position: 200% center; }
+}
+
+/* RESİM DÜZENİ */
+/* style.css dosyanızda img etiketini bununla değiştirin veya ekleyin */
+img {
+    max-width: 100%; /* Resimlerin kutunun dışına asla taşmamasını sağlar */
+    height: auto; /* Resmin orijinal en-boy oranını korur */
+    display: block; /* Resimlerin altında boşluk bırakmasını engeller */
+    margin: 30px auto; /* Resimlerin üstten ve alttan boşluk bırakmasını sağlar */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border: 2px solid #fcf6ba; /* Altın sarısı çerçeve */
+}
+
+.resim-full {
+    width: 100%;
+    height: auto;
+}
+
+.esnek-blok {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.resim-yan {
+    width: 20px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+/* İÇERİK */
+.icerik h2 {
+    color: #8a6d3b;
+    font-size: 2rem;
+    margin-top: 50px;
+    border-bottom: 3px solid #fcf6ba;
+    padding-bottom: 10px;
+}
+
+.icerik p {
+    font-size: 1.2rem;
+    line-height: 1.9;
+    text-align: justify;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+ul {
+    background: #fdfaf3;
+    padding: 25px 50px;
+    border-radius: 15px;
+    border-left: 6px solid #d4af37;
+}
+
+li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+b {
+    color: #b38728;
+}
+
+/* MOBİL TASARIM */
+@media (max-width: 800px) {
+    .metin { font-size: 2.2rem; }
+    .esnek-blok { flex-direction: column; }
+    .resim-yan { width: 100%; }
+    .altin-oran-konteynir { padding: 30px; }
+}
